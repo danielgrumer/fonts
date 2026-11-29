@@ -649,6 +649,7 @@ Aldrich,,/Sans/Superellipse,90,
 Aldrich,,/Theme/Techno,10,
 Alef,,/Expressive/Active,10,
 Alef,,/Expressive/Calm,68,
+Alef,,/Expressive/Childlike,0,hebrew
 Alef,,/Expressive/Competent,75,hebrew
 Alef,,/Expressive/Loud,1,
 Alef,,/Expressive/Playful,0,hebrew
@@ -4298,6 +4299,7 @@ Belgrano,,/Quality/Drawing,70,
 Belgrano,,/Quality/Spacing,60,
 Belgrano,,/Quality/Wordspace,80,
 Bellefair,,/Expressive/Business,50,
+Bellefair,,/Expressive/Childlike,0,hebrew
 Bellefair,,/Expressive/Competent,40,
 Bellefair,,/Expressive/Playful,0,hebrew
 Bellefair,,/Expressive/Rugged,20,
@@ -6344,6 +6346,7 @@ Carattere,,/Quality/Wordspace,90,
 Carattere,,/Script/Formal,80,
 Carattere,,/Script/Handwritten,20,
 Cardo,,/Expressive/Business,55,
+Cardo,,/Expressive/Childlike,0,hebrew
 Cardo,,/Expressive/Competent,40,
 Cardo,,/Expressive/Loud,1,
 Cardo,,/Expressive/Playful,0,hebrew
@@ -8348,6 +8351,7 @@ Datatype,,/Quality/Spacing,90,
 Datatype,,/Quality/Wordspace,100,
 Datatype,,/Sans/Neo Grotesque,80,
 Datatype,,/Special use/Symbols,100,
+David Libre,,/Expressive/Childlike,0,hebrew
 David Libre,,/Expressive/Competent,55,hebrew
 David Libre,,/Expressive/Loud,1,
 David Libre,,/Expressive/Playful,0,hebrew
@@ -12406,6 +12410,7 @@ Gveret Levin,,/Expressive/Active,80,
 Gveret Levin,,/Expressive/Artistic,80,
 Gveret Levin,,/Expressive/Awkward,12,
 Gveret Levin,,/Expressive/Childlike,40,
+Gveret Levin,,/Expressive/Childlike,80,hebrew
 Gveret Levin,,/Expressive/Competent,0,hebrew
 Gveret Levin,,/Expressive/Cute,30,
 Gveret Levin,,/Expressive/Excited,50,
@@ -13260,6 +13265,7 @@ IBM Plex Sans Devanagari,,/Sans/Neo Grotesque,100,
 IBM Plex Sans Devanagari,,/Sans/Superellipse,10,
 IBM Plex Sans Hebrew,,/Expressive/Business,90,
 IBM Plex Sans Hebrew,,/Expressive/Calm,80,
+IBM Plex Sans Hebrew,,/Expressive/Childlike,0,hebrew
 IBM Plex Sans Hebrew,,/Expressive/Competent,90,
 IBM Plex Sans Hebrew,,/Expressive/Futuristic,5,
 IBM Plex Sans Hebrew,,/Expressive/Loud,1,
@@ -15109,6 +15115,7 @@ Kapakana,,/Quality/Spacing,70,
 Kapakana,,/Quality/Wordspace,70,
 Kapakana,,/Script/Formal,100,
 Karantina,,/Expressive/Awkward,20,
+Karantina,,/Expressive/Childlike,0,hebrew
 Karantina,,/Expressive/Competent,55,hebrew
 Karantina,,/Expressive/Futuristic,10,
 Karantina,,/Expressive/Loud,54,
@@ -17332,6 +17339,7 @@ M PLUS 1p,,/Expressive/Active,0,cyrillic
 M PLUS 1p,,/Expressive/Business,80,
 M PLUS 1p,,/Expressive/Calm,90,
 M PLUS 1p,,/Expressive/Childlike,0,cyrillic
+M PLUS 1p,,/Expressive/Childlike,50,hebrew
 M PLUS 1p,,/Expressive/Competent,40,
 M PLUS 1p,,/Expressive/Cute,0,cyrillic
 M PLUS 1p,,/Expressive/Futuristic,0,cyrillic
@@ -17418,6 +17426,7 @@ M PLUS Rounded 1c,,/Expressive/Active,0,cyrillic
 M PLUS Rounded 1c,,/Expressive/Business,80,
 M PLUS Rounded 1c,,/Expressive/Calm,85,
 M PLUS Rounded 1c,,/Expressive/Childlike,0,cyrillic
+M PLUS Rounded 1c,,/Expressive/Childlike,55,hebrew
 M PLUS Rounded 1c,,/Expressive/Competent,40,
 M PLUS Rounded 1c,,/Expressive/Cute,0,cyrillic
 M PLUS Rounded 1c,,/Expressive/Futuristic,0,cyrillic
@@ -18627,6 +18636,8 @@ Miriam Libre,wght@400,/Expressive/Calm,52,
 Miriam Libre,wght@700,/Expressive/Calm,48,
 Miriam Libre,wght@400,/Expressive/Childlike,15,
 Miriam Libre,wght@700,/Expressive/Childlike,21,
+Miriam Libre,wght@400,/Expressive/Childlike,55,hebrew
+Miriam Libre,wght@700,/Expressive/Childlike,50,hebrew
 Miriam Libre,wght@400,/Expressive/Competent,43,
 Miriam Libre,wght@700,/Expressive/Competent,38,
 Miriam Libre,wght@400,/Expressive/Competent,70,hebrew
@@ -21471,6 +21482,10 @@ Noto Sans Hebrew,"wdth,wght@62.5,100",/Expressive/Calm,90,
 Noto Sans Hebrew,"wdth,wght@62.5,900",/Expressive/Calm,90,
 Noto Sans Hebrew,"wdth,wght@100,100",/Expressive/Calm,94,
 Noto Sans Hebrew,"wdth,wght@100,900",/Expressive/Calm,94,
+Noto Sans Hebrew,"wdth,wght@62.5,100",/Expressive/Childlike,0,hebrew
+Noto Sans Hebrew,"wdth,wght@100,100",/Expressive/Childlike,0,hebrew
+Noto Sans Hebrew,"wdth,wght@62.5,900",/Expressive/Childlike,0,hebrew
+Noto Sans Hebrew,"wdth,wght@100,900",/Expressive/Childlike,0,hebrew
 Noto Sans Hebrew,"wdth,wght@62.5,100",/Expressive/Competent,80,
 Noto Sans Hebrew,"wdth,wght@62.5,900",/Expressive/Competent,80,
 Noto Sans Hebrew,"wdth,wght@100,100",/Expressive/Competent,82,
@@ -24259,6 +24274,10 @@ Noto Serif Hebrew,"wdth,wght@62.5,100",/Expressive/Calm,85,
 Noto Serif Hebrew,"wdth,wght@62.5,900",/Expressive/Calm,85,
 Noto Serif Hebrew,"wdth,wght@100,100",/Expressive/Calm,87,
 Noto Serif Hebrew,"wdth,wght@100,900",/Expressive/Calm,87,
+Noto Serif Hebrew,"wdth,wght@62.5,100",/Expressive/Childlike,0,hebrew
+Noto Serif Hebrew,"wdth,wght@100,100",/Expressive/Childlike,0,hebrew
+Noto Serif Hebrew,"wdth,wght@62.5,900",/Expressive/Childlike,0,hebrew
+Noto Serif Hebrew,"wdth,wght@100,900",/Expressive/Childlike,0,hebrew
 Noto Serif Hebrew,"wdth,wght@62.5,100",/Expressive/Competent,80,
 Noto Serif Hebrew,"wdth,wght@62.5,900",/Expressive/Competent,80,
 Noto Serif Hebrew,"wdth,wght@100,100",/Expressive/Competent,82,
@@ -27072,6 +27091,8 @@ Playpen Sans Hebrew,wght@100,/Expressive/Calm,8,
 Playpen Sans Hebrew,wght@800,/Expressive/Calm,6,
 Playpen Sans Hebrew,wght@100,/Expressive/Childlike,85,
 Playpen Sans Hebrew,wght@800,/Expressive/Childlike,88,
+Playpen Sans Hebrew,wght@100,/Expressive/Childlike,90,hebrew
+Playpen Sans Hebrew,wght@800,/Expressive/Childlike,98,hebrew
 Playpen Sans Hebrew,wght@100,/Expressive/Competent,30,
 Playpen Sans Hebrew,wght@800,/Expressive/Competent,30,
 Playpen Sans Hebrew,wght@100,/Expressive/Excited,20,
@@ -32622,6 +32643,7 @@ Seaweed Script,,/Script/Handwritten,20,
 Seaweed Script,,/Theme/Brush,20,
 Secular One,,/Expressive/Active,20,
 Secular One,,/Expressive/Calm,45,
+Secular One,,/Expressive/Childlike,0,hebrew
 Secular One,,/Expressive/Competent,75,hebrew
 Secular One,,/Expressive/Innovative,10,
 Secular One,,/Expressive/Loud,18,
@@ -33649,6 +33671,7 @@ Solitreo,,/Expressive/Active,78,
 Solitreo,,/Expressive/Artistic,42,
 Solitreo,,/Expressive/Awkward,32,
 Solitreo,,/Expressive/Childlike,70,
+Solitreo,,/Expressive/Childlike,50,hebrew
 Solitreo,,/Expressive/Competent,0,hebrew
 Solitreo,,/Expressive/Cute,25,
 Solitreo,,/Expressive/Excited,50,
@@ -34616,6 +34639,7 @@ Sue Ellen Francisco,,/Quality/Drawing,40,
 Sue Ellen Francisco,,/Quality/Spacing,70,
 Sue Ellen Francisco,,/Quality/Wordspace,60,
 Sue Ellen Francisco,,/Script/Handwritten,100,
+Suez One,,/Expressive/Childlike,0,hebrew
 Suez One,,/Expressive/Competent,65,hebrew
 Suez One,,/Expressive/Loud,41,
 Suez One,,/Expressive/Playful,0,hebrew
@@ -36405,6 +36429,7 @@ Vampiro One,,/Script/Informal,50,
 Vampiro One,,/Theme/Brush,20,
 Varela Round,,/Expressive/Business,41,
 Varela Round,,/Expressive/Calm,85,
+Varela Round,,/Expressive/Childlike,0,hebrew
 Varela Round,,/Expressive/Competent,35,
 Varela Round,,/Expressive/Cute,10,
 Varela Round,,/Expressive/Loud,1,

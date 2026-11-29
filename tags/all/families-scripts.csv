@@ -648,6 +648,7 @@ Aldrich,,/Sans/Grotesque,10,
 Aldrich,,/Sans/Superellipse,90,
 Aldrich,,/Theme/Techno,10,
 Alef,,/Expressive/Active,10,
+Alef,,/Expressive/Awkward,0,hebrew
 Alef,,/Expressive/Calm,68,
 Alef,,/Expressive/Childlike,0,hebrew
 Alef,,/Expressive/Competent,75,hebrew
@@ -4301,6 +4302,7 @@ Belgrano,,/Quality/Concept,60,
 Belgrano,,/Quality/Drawing,70,
 Belgrano,,/Quality/Spacing,60,
 Belgrano,,/Quality/Wordspace,80,
+Bellefair,,/Expressive/Awkward,0,hebrew
 Bellefair,,/Expressive/Business,50,
 Bellefair,,/Expressive/Childlike,0,hebrew
 Bellefair,,/Expressive/Competent,40,
@@ -5359,6 +5361,7 @@ Boldonse,,/Quality/Spacing,70,
 Boldonse,,/Quality/Wordspace,80,
 Boldonse,,/Sans/Grotesque,100,
 Bona Nova SC,,/Expressive/Active,0,cyrillic
+Bona Nova SC,,/Expressive/Awkward,0,hebrew
 Bona Nova SC,,/Expressive/Business,65,
 Bona Nova SC,,/Expressive/Calm,20,
 Bona Nova SC,,/Expressive/Childlike,0,cyrillic
@@ -5378,6 +5381,7 @@ Bona Nova SC,,/Quality/Spacing,80,
 Bona Nova SC,,/Quality/Wordspace,60,
 Bona Nova SC,,/Serif/Humanist Venetian,100,
 Bona Nova,,/Expressive/Active,0,cyrillic
+Bona Nova,,/Expressive/Awkward,0,hebrew
 Bona Nova,,/Expressive/Business,67,
 Bona Nova,,/Expressive/Calm,20,
 Bona Nova,,/Expressive/Childlike,0,cyrillic
@@ -6349,6 +6353,7 @@ Carattere,,/Quality/Spacing,70,
 Carattere,,/Quality/Wordspace,90,
 Carattere,,/Script/Formal,80,
 Carattere,,/Script/Handwritten,20,
+Cardo,,/Expressive/Awkward,70,hebrew
 Cardo,,/Expressive/Business,55,
 Cardo,,/Expressive/Childlike,0,hebrew
 Cardo,,/Expressive/Competent,40,
@@ -6441,6 +6446,9 @@ Cascadia Code,wght@700,/Expressive/Active,0,cyrillic
 Cascadia Code,wght@200,/Expressive/Awkward,5,
 Cascadia Code,wght@400,/Expressive/Awkward,5,
 Cascadia Code,wght@700,/Expressive/Awkward,5,
+Cascadia Code,wght@200,/Expressive/Awkward,60,hebrew
+Cascadia Code,wght@400,/Expressive/Awkward,60,hebrew
+Cascadia Code,wght@700,/Expressive/Awkward,75,hebrew
 Cascadia Code,wght@200,/Expressive/Calm,45,
 Cascadia Code,wght@700,/Expressive/Calm,43,
 Cascadia Code,wght@200,/Expressive/Childlike,1,
@@ -6476,6 +6484,9 @@ Cascadia Mono,wght@700,/Expressive/Active,0,cyrillic
 Cascadia Mono,wght@200,/Expressive/Awkward,5,
 Cascadia Mono,wght@400,/Expressive/Awkward,5,
 Cascadia Mono,wght@700,/Expressive/Awkward,5,
+Cascadia Mono,wght@200,/Expressive/Awkward,60,hebrew
+Cascadia Mono,wght@400,/Expressive/Awkward,60,hebrew
+Cascadia Mono,wght@700,/Expressive/Awkward,75,hebrew
 Cascadia Mono,wght@200,/Expressive/Calm,40,
 Cascadia Mono,wght@700,/Expressive/Calm,34,
 Cascadia Mono,wght@200,/Expressive/Childlike,1,
@@ -7922,6 +7933,7 @@ Courier Prime,,/Quality/Spacing,90,
 Courier Prime,,/Quality/Wordspace,100,
 Courier Prime,,/Slab/Clarendon,70,
 Cousine,,/Expressive/Active,0,cyrillic
+Cousine,,/Expressive/Awkward,70,hebrew
 Cousine,,/Expressive/Business,10,
 Cousine,,/Expressive/Calm,60,
 Cousine,,/Expressive/Childlike,0,cyrillic
@@ -8356,6 +8368,7 @@ Datatype,,/Quality/Spacing,90,
 Datatype,,/Quality/Wordspace,100,
 Datatype,,/Sans/Neo Grotesque,80,
 Datatype,,/Special use/Symbols,100,
+David Libre,,/Expressive/Awkward,0,hebrew
 David Libre,,/Expressive/Childlike,0,hebrew
 David Libre,,/Expressive/Competent,55,hebrew
 David Libre,,/Expressive/Futuristic,0,hebrew
@@ -12566,6 +12579,8 @@ Hanalei,,/Theme/Wacky,20,
 Handjet,wght@100,/Expressive/Active,0,cyrillic
 Handjet,wght@900,/Expressive/Active,0,cyrillic
 Handjet,,/Expressive/Awkward,50,
+Handjet,wght@100,/Expressive/Awkward,80,hebrew
+Handjet,wght@900,/Expressive/Awkward,95,hebrew
 Handjet,wght@100,/Expressive/Childlike,0,cyrillic
 Handjet,wght@900,/Expressive/Childlike,0,cyrillic
 Handjet,wght@100,/Expressive/Competent,0,hebrew
@@ -13278,6 +13293,7 @@ IBM Plex Sans Devanagari,,/Quality/Spacing,70,
 IBM Plex Sans Devanagari,,/Quality/Wordspace,100,
 IBM Plex Sans Devanagari,,/Sans/Neo Grotesque,100,
 IBM Plex Sans Devanagari,,/Sans/Superellipse,10,
+IBM Plex Sans Hebrew,,/Expressive/Awkward,0,hebrew
 IBM Plex Sans Hebrew,,/Expressive/Business,90,
 IBM Plex Sans Hebrew,,/Expressive/Calm,80,
 IBM Plex Sans Hebrew,,/Expressive/Childlike,0,hebrew
@@ -16541,6 +16557,7 @@ Libertinus Serif Display,,/Quality/Spacing,80,
 Libertinus Serif Display,,/Quality/Wordspace,90,
 Libertinus Serif Display,,/Serif/Transitional,100,
 Libertinus Serif,,/Expressive/Active,0,cyrillic
+Libertinus Serif,,/Expressive/Awkward,0,hebrew
 Libertinus Serif,,/Expressive/Business,70,
 Libertinus Serif,,/Expressive/Childlike,0,cyrillic
 Libertinus Serif,,/Expressive/Competent,51,
@@ -17225,6 +17242,7 @@ Lumanosimo,,/Quality/Spacing,70,
 Lumanosimo,,/Quality/Wordspace,65,
 Lumanosimo,,/Script/Informal,50,
 Lunasima,,/Expressive/Active,0,cyrillic
+Lunasima,,/Expressive/Awkward,60,hebrew
 Lunasima,,/Expressive/Business,80,
 Lunasima,,/Expressive/Calm,89,
 Lunasima,,/Expressive/Childlike,0,cyrillic
@@ -17352,6 +17370,7 @@ M PLUS 1,,/Quality/Wordspace,80,
 M PLUS 1,,/Sans/Geometric,50,
 M PLUS 1,,/Sans/Humanist,50,
 M PLUS 1p,,/Expressive/Active,0,cyrillic
+M PLUS 1p,,/Expressive/Awkward,65,hebrew
 M PLUS 1p,,/Expressive/Business,80,
 M PLUS 1p,,/Expressive/Calm,90,
 M PLUS 1p,,/Expressive/Childlike,0,cyrillic
@@ -17439,6 +17458,7 @@ M PLUS Code Latin,,/Quality/Drawing,72,
 M PLUS Code Latin,,/Quality/Spacing,70,
 M PLUS Code Latin,,/Quality/Wordspace,100,
 M PLUS Rounded 1c,,/Expressive/Active,0,cyrillic
+M PLUS Rounded 1c,,/Expressive/Awkward,65,hebrew
 M PLUS Rounded 1c,,/Expressive/Business,80,
 M PLUS Rounded 1c,,/Expressive/Calm,85,
 M PLUS Rounded 1c,,/Expressive/Childlike,0,cyrillic
@@ -20365,6 +20385,7 @@ Noto Nastaliq Urdu,,/Serif/Transitional,100,
 Noto Rashi Hebrew,wght@100,/Expressive/Awkward,5,
 Noto Rashi Hebrew,wght@400,/Expressive/Awkward,5,
 Noto Rashi Hebrew,wght@900,/Expressive/Awkward,5,
+Noto Rashi Hebrew,,/Expressive/Awkward,90,hebrew
 Noto Rashi Hebrew,wght@100,/Expressive/Business,60,
 Noto Rashi Hebrew,wght@400,/Expressive/Business,90,
 Noto Rashi Hebrew,wght@900,/Expressive/Business,80,
@@ -32673,6 +32694,7 @@ Seaweed Script,,/Quality/Wordspace,60,
 Seaweed Script,,/Script/Handwritten,20,
 Seaweed Script,,/Theme/Brush,20,
 Secular One,,/Expressive/Active,20,
+Secular One,,/Expressive/Awkward,0,hebrew
 Secular One,,/Expressive/Calm,45,
 Secular One,,/Expressive/Childlike,0,hebrew
 Secular One,,/Expressive/Competent,75,hebrew
@@ -33701,7 +33723,7 @@ Sofia,,/Quality/Wordspace,60,
 Sofia,,/Script/Upright Script,100,
 Solitreo,,/Expressive/Active,78,
 Solitreo,,/Expressive/Artistic,42,
-Solitreo,,/Expressive/Awkward,32,
+Solitreo,,/Expressive/Awkward,95,
 Solitreo,,/Expressive/Childlike,70,
 Solitreo,,/Expressive/Childlike,50,hebrew
 Solitreo,,/Expressive/Competent,0,hebrew
@@ -34672,6 +34694,7 @@ Sue Ellen Francisco,,/Quality/Drawing,40,
 Sue Ellen Francisco,,/Quality/Spacing,70,
 Sue Ellen Francisco,,/Quality/Wordspace,60,
 Sue Ellen Francisco,,/Script/Handwritten,100,
+Suez One,,/Expressive/Awkward,0,hebrew
 Suez One,,/Expressive/Childlike,0,hebrew
 Suez One,,/Expressive/Competent,65,hebrew
 Suez One,,/Expressive/Futuristic,0,hebrew
@@ -35413,6 +35436,7 @@ Timmana,,/Quality/Spacing,30,
 Timmana,,/Quality/Wordspace,100,
 Timmana,,/Sans/Humanist,100,
 Tinos,,/Expressive/Active,0,cyrillic
+Tinos,,/Expressive/Awkward,0,hebrew
 Tinos,,/Expressive/Business,82,
 Tinos,,/Expressive/Childlike,0,cyrillic
 Tinos,,/Expressive/Competent,70,
@@ -36461,6 +36485,7 @@ Vampiro One,,/Quality/Spacing,70,
 Vampiro One,,/Quality/Wordspace,80,
 Vampiro One,,/Script/Informal,50,
 Vampiro One,,/Theme/Brush,20,
+Varela Round,,/Expressive/Awkward,0,hebrew
 Varela Round,,/Expressive/Business,41,
 Varela Round,,/Expressive/Calm,85,
 Varela Round,,/Expressive/Childlike,0,hebrew

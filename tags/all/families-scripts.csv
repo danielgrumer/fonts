@@ -652,6 +652,7 @@ Alef,,/Expressive/Awkward,0,hebrew
 Alef,,/Expressive/Calm,68,
 Alef,,/Expressive/Childlike,0,hebrew
 Alef,,/Expressive/Competent,75,hebrew
+Alef,,/Expressive/Excited,0,hebrew
 Alef,,/Expressive/Futuristic,0,hebrew
 Alef,,/Expressive/Happy,0,hebrew
 Alef,,/Expressive/Loud,1,
@@ -1329,6 +1330,7 @@ Amatic SC,,/Expressive/Childlike,20,
 Amatic SC,,/Expressive/Competent,0,hebrew
 Amatic SC,,/Expressive/Cute,82,cyrillic
 Amatic SC,,/Expressive/Excited,5,
+Amatic SC,,/Expressive/Excited,50,hebrew
 Amatic SC,,/Expressive/Futuristic,0,cyrillic
 Amatic SC,,/Expressive/Happy,33,
 Amatic SC,,/Expressive/Happy,68,hebrew
@@ -2694,6 +2696,8 @@ Arimo,wght@400,/Expressive/Competent,60,hebrew
 Arimo,wght@700,/Expressive/Competent,60,hebrew
 Arimo,wght@400,/Expressive/Cute,0,cyrillic
 Arimo,wght@700,/Expressive/Cute,0,cyrillic
+Arimo,wght@400,/Expressive/Excited,0,hebrew
+Arimo,wght@700,/Expressive/Excited,0,hebrew
 Arimo,wght@400,/Expressive/Futuristic,0,cyrillic
 Arimo,wght@700,/Expressive/Futuristic,0,cyrillic
 Arimo,wght@400,/Expressive/Happy,0,cyrillic
@@ -3006,6 +3010,8 @@ Assistant,wght@200,/Expressive/Competent,90,hebrew
 Assistant,wght@400,/Expressive/Competent,95,hebrew
 Assistant,wght@700,/Expressive/Competent,95,hebrew
 Assistant,wght@900,/Expressive/Competent,95,hebrew
+Assistant,wght@200,/Expressive/Excited,0,hebrew
+Assistant,wght@800,/Expressive/Excited,0,hebrew
 Assistant,wght@200,/Expressive/Futuristic,0,hebrew
 Assistant,wght@800,/Expressive/Futuristic,0,hebrew
 Assistant,wght@200,/Expressive/Happy,6,
@@ -4308,6 +4314,7 @@ Bellefair,,/Expressive/Awkward,0,hebrew
 Bellefair,,/Expressive/Business,50,
 Bellefair,,/Expressive/Childlike,0,hebrew
 Bellefair,,/Expressive/Competent,40,
+Bellefair,,/Expressive/Excited,0,hebrew
 Bellefair,,/Expressive/Futuristic,0,hebrew
 Bellefair,,/Expressive/Happy,0,hebrew
 Bellefair,,/Expressive/Playful,0,hebrew
@@ -5370,6 +5377,7 @@ Bona Nova SC,,/Expressive/Calm,20,
 Bona Nova SC,,/Expressive/Childlike,0,cyrillic
 Bona Nova SC,,/Expressive/Competent,0,hebrew
 Bona Nova SC,,/Expressive/Cute,0,cyrillic
+Bona Nova SC,,/Expressive/Excited,0,hebrew
 Bona Nova SC,,/Expressive/Futuristic,0,cyrillic
 Bona Nova SC,,/Expressive/Happy,0,cyrillic
 Bona Nova SC,,/Expressive/Loud,1,
@@ -5390,6 +5398,7 @@ Bona Nova,,/Expressive/Calm,20,
 Bona Nova,,/Expressive/Childlike,0,cyrillic
 Bona Nova,,/Expressive/Competent,50,
 Bona Nova,,/Expressive/Cute,0,cyrillic
+Bona Nova,,/Expressive/Excited,0,hebrew
 Bona Nova,,/Expressive/Futuristic,0,cyrillic
 Bona Nova,,/Expressive/Happy,0,cyrillic
 Bona Nova,,/Expressive/Loud,1,
@@ -6360,6 +6369,7 @@ Cardo,,/Expressive/Awkward,70,hebrew
 Cardo,,/Expressive/Business,55,
 Cardo,,/Expressive/Childlike,0,hebrew
 Cardo,,/Expressive/Competent,40,
+Cardo,,/Expressive/Excited,0,hebrew
 Cardo,,/Expressive/Futuristic,0,hebrew
 Cardo,,/Expressive/Happy,0,hebrew
 Cardo,,/Expressive/Loud,1,
@@ -6461,6 +6471,8 @@ Cascadia Code,wght@200,/Expressive/Competent,64,
 Cascadia Code,wght@700,/Expressive/Competent,64,
 Cascadia Code,wght@200,/Expressive/Cute,52,cyrillic
 Cascadia Code,wght@700,/Expressive/Cute,54,cyrillic
+Cascadia Code,wght@200,/Expressive/Excited,0,hebrew
+Cascadia Code,wght@700,/Expressive/Excited,0,hebrew
 Cascadia Code,wght@200,/Expressive/Futuristic,22,
 Cascadia Code,wght@400,/Expressive/Futuristic,25,
 Cascadia Code,wght@700,/Expressive/Futuristic,28,
@@ -6499,6 +6511,8 @@ Cascadia Mono,wght@200,/Expressive/Competent,62,
 Cascadia Mono,wght@700,/Expressive/Competent,62,
 Cascadia Mono,wght@200,/Expressive/Cute,52,cyrillic
 Cascadia Mono,wght@700,/Expressive/Cute,54,cyrillic
+Cascadia Mono,wght@200,/Expressive/Excited,0,hebrew
+Cascadia Mono,wght@700,/Expressive/Excited,0,hebrew
 Cascadia Mono,wght@200,/Expressive/Futuristic,24,
 Cascadia Mono,wght@400,/Expressive/Futuristic,25,
 Cascadia Mono,wght@700,/Expressive/Futuristic,26,
@@ -7943,6 +7957,7 @@ Cousine,,/Expressive/Calm,60,
 Cousine,,/Expressive/Childlike,0,cyrillic
 Cousine,,/Expressive/Competent,50,hebrew
 Cousine,,/Expressive/Cute,0,cyrillic
+Cousine,,/Expressive/Excited,0,hebrew
 Cousine,,/Expressive/Futuristic,25,
 Cousine,,/Expressive/Happy,0,cyrillic
 Cousine,,/Expressive/Loud,1,
@@ -8375,6 +8390,7 @@ Datatype,,/Special use/Symbols,100,
 David Libre,,/Expressive/Awkward,0,hebrew
 David Libre,,/Expressive/Childlike,0,hebrew
 David Libre,,/Expressive/Competent,55,hebrew
+David Libre,,/Expressive/Excited,0,hebrew
 David Libre,,/Expressive/Futuristic,0,hebrew
 David Libre,,/Expressive/Happy,0,hebrew
 David Libre,,/Expressive/Loud,1,
@@ -10690,6 +10706,8 @@ Frank Ruhl Libre,wght@300,/Expressive/Childlike,11,
 Frank Ruhl Libre,wght@900,/Expressive/Childlike,13,
 Frank Ruhl Libre,wght@300,/Expressive/Competent,62,
 Frank Ruhl Libre,wght@900,/Expressive/Competent,58,
+Frank Ruhl Libre,wght@300,/Expressive/Excited,0,hebrew
+Frank Ruhl Libre,wght@900,/Expressive/Excited,0,hebrew
 Frank Ruhl Libre,wght@300,/Expressive/Fancy,12,
 Frank Ruhl Libre,wght@900,/Expressive/Fancy,14,
 Frank Ruhl Libre,wght@300,/Expressive/Futuristic,0,hebrew
@@ -12446,6 +12464,7 @@ Gveret Levin,,/Expressive/Childlike,80,hebrew
 Gveret Levin,,/Expressive/Competent,0,hebrew
 Gveret Levin,,/Expressive/Cute,30,
 Gveret Levin,,/Expressive/Excited,50,
+Gveret Levin,,/Expressive/Excited,70,hebrew
 Gveret Levin,,/Expressive/Futuristic,0,hebrew
 Gveret Levin,,/Expressive/Happy,76,
 Gveret Levin,,/Expressive/Playful,60,
@@ -12594,6 +12613,8 @@ Handjet,wght@100,/Expressive/Competent,0,hebrew
 Handjet,wght@900,/Expressive/Competent,0,hebrew
 Handjet,wght@100,/Expressive/Cute,0,cyrillic
 Handjet,wght@900,/Expressive/Cute,0,cyrillic
+Handjet,wght@100,/Expressive/Excited,0,hebrew
+Handjet,wght@900,/Expressive/Excited,0,hebrew
 Handjet,wght@100,/Expressive/Futuristic,20,
 Handjet,wght@400,/Expressive/Futuristic,77,
 Handjet,wght@900,/Expressive/Futuristic,80,
@@ -12763,6 +12784,8 @@ Heebo,wght@900,/Expressive/Competent,70,
 Heebo,wght@100,/Expressive/Competent,75,hebrew
 Heebo,wght@400,/Expressive/Competent,88,hebrew
 Heebo,wght@900,/Expressive/Competent,82,hebrew
+Heebo,wght@100,/Expressive/Excited,0,hebrew
+Heebo,wght@900,/Expressive/Excited,0,hebrew
 Heebo,wght@100,/Expressive/Futuristic,60,hebrew
 Heebo,wght@900,/Expressive/Futuristic,65,hebrew
 Heebo,wght@100,/Expressive/Happy,0,hebrew
@@ -13307,6 +13330,7 @@ IBM Plex Sans Hebrew,,/Expressive/Business,90,
 IBM Plex Sans Hebrew,,/Expressive/Calm,80,
 IBM Plex Sans Hebrew,,/Expressive/Childlike,0,hebrew
 IBM Plex Sans Hebrew,,/Expressive/Competent,90,
+IBM Plex Sans Hebrew,,/Expressive/Excited,0,hebrew
 IBM Plex Sans Hebrew,,/Expressive/Futuristic,5,
 IBM Plex Sans Hebrew,,/Expressive/Futuristic,75,hebrew
 IBM Plex Sans Hebrew,,/Expressive/Happy,0,hebrew
@@ -15159,6 +15183,7 @@ Kapakana,,/Script/Formal,100,
 Karantina,,/Expressive/Awkward,20,
 Karantina,,/Expressive/Childlike,0,hebrew
 Karantina,,/Expressive/Competent,55,hebrew
+Karantina,,/Expressive/Excited,0,hebrew
 Karantina,,/Expressive/Futuristic,75,
 Karantina,,/Expressive/Happy,0,hebrew
 Karantina,,/Expressive/Loud,54,
@@ -16574,6 +16599,7 @@ Libertinus Serif,,/Expressive/Childlike,0,cyrillic
 Libertinus Serif,,/Expressive/Competent,51,
 Libertinus Serif,,/Expressive/Competent,40,hebrew
 Libertinus Serif,,/Expressive/Cute,0,cyrillic
+Libertinus Serif,,/Expressive/Excited,0,hebrew
 Libertinus Serif,,/Expressive/Futuristic,0,cyrillic
 Libertinus Serif,,/Expressive/Happy,0,cyrillic
 Libertinus Serif,,/Expressive/Loud,1,
@@ -17259,6 +17285,7 @@ Lunasima,,/Expressive/Calm,89,
 Lunasima,,/Expressive/Childlike,0,cyrillic
 Lunasima,,/Expressive/Competent,45,
 Lunasima,,/Expressive/Cute,0,cyrillic
+Lunasima,,/Expressive/Excited,0,hebrew
 Lunasima,,/Expressive/Futuristic,0,cyrillic
 Lunasima,,/Expressive/Happy,0,cyrillic
 Lunasima,,/Expressive/Loud,1,
@@ -17388,6 +17415,7 @@ M PLUS 1p,,/Expressive/Childlike,0,cyrillic
 M PLUS 1p,,/Expressive/Childlike,50,hebrew
 M PLUS 1p,,/Expressive/Competent,40,
 M PLUS 1p,,/Expressive/Cute,0,cyrillic
+M PLUS 1p,,/Expressive/Excited,0,hebrew
 M PLUS 1p,,/Expressive/Futuristic,0,cyrillic
 M PLUS 1p,,/Expressive/Happy,0,cyrillic
 M PLUS 1p,,/Expressive/Loud,1,
@@ -17476,6 +17504,7 @@ M PLUS Rounded 1c,,/Expressive/Childlike,0,cyrillic
 M PLUS Rounded 1c,,/Expressive/Childlike,55,hebrew
 M PLUS Rounded 1c,,/Expressive/Competent,40,
 M PLUS Rounded 1c,,/Expressive/Cute,0,cyrillic
+M PLUS Rounded 1c,,/Expressive/Excited,0,hebrew
 M PLUS Rounded 1c,,/Expressive/Futuristic,0,cyrillic
 M PLUS Rounded 1c,,/Expressive/Happy,0,cyrillic
 M PLUS Rounded 1c,,/Expressive/Happy,55,hebrew
@@ -18690,6 +18719,8 @@ Miriam Libre,wght@400,/Expressive/Competent,43,
 Miriam Libre,wght@700,/Expressive/Competent,38,
 Miriam Libre,wght@400,/Expressive/Competent,70,hebrew
 Miriam Libre,wght@700,/Expressive/Competent,70,hebrew
+Miriam Libre,wght@400,/Expressive/Excited,0,hebrew
+Miriam Libre,wght@700,/Expressive/Excited,0,hebrew
 Miriam Libre,wght@400,/Expressive/Futuristic,10,
 Miriam Libre,wght@700,/Expressive/Futuristic,10,
 Miriam Libre,wght@400,/Expressive/Happy,0,hebrew
@@ -20411,6 +20442,8 @@ Noto Rashi Hebrew,wght@100,/Expressive/Competent,88,
 Noto Rashi Hebrew,wght@900,/Expressive/Competent,88,
 Noto Rashi Hebrew,wght@100,/Expressive/Competent,10,hebrew
 Noto Rashi Hebrew,wght@900,/Expressive/Competent,10,hebrew
+Noto Rashi Hebrew,wght@100,/Expressive/Excited,0,hebrew
+Noto Rashi Hebrew,wght@900,/Expressive/Excited,0,hebrew
 Noto Rashi Hebrew,wght@100,/Expressive/Futuristic,0,hebrew
 Noto Rashi Hebrew,wght@900,/Expressive/Futuristic,0,hebrew
 Noto Rashi Hebrew,wght@100,/Expressive/Happy,0,hebrew
@@ -21549,6 +21582,10 @@ Noto Sans Hebrew,"wdth,wght@62.5,100",/Expressive/Cute,4,
 Noto Sans Hebrew,"wdth,wght@62.5,900",/Expressive/Cute,4,
 Noto Sans Hebrew,"wdth,wght@100,100",/Expressive/Cute,4,
 Noto Sans Hebrew,"wdth,wght@100,900",/Expressive/Cute,4,
+Noto Sans Hebrew,"wdth,wght@62.5,100",/Expressive/Excited,0,hebrew
+Noto Sans Hebrew,"wdth,wght@100,100",/Expressive/Excited,0,hebrew
+Noto Sans Hebrew,"wdth,wght@62.5,900",/Expressive/Excited,0,hebrew
+Noto Sans Hebrew,"wdth,wght@100,900",/Expressive/Excited,0,hebrew
 Noto Sans Hebrew,"wdth,wght@62.5,100",/Expressive/Futuristic,0,hebrew
 Noto Sans Hebrew,"wdth,wght@100,100",/Expressive/Futuristic,0,hebrew
 Noto Sans Hebrew,"wdth,wght@62.5,900",/Expressive/Futuristic,0,hebrew
@@ -24353,6 +24390,10 @@ Noto Serif Hebrew,"wdth,wght@62.5,100",/Expressive/Cute,2,
 Noto Serif Hebrew,"wdth,wght@62.5,900",/Expressive/Cute,2,
 Noto Serif Hebrew,"wdth,wght@100,100",/Expressive/Cute,2,
 Noto Serif Hebrew,"wdth,wght@100,900",/Expressive/Cute,2,
+Noto Serif Hebrew,"wdth,wght@62.5,100",/Expressive/Excited,0,hebrew
+Noto Serif Hebrew,"wdth,wght@100,100",/Expressive/Excited,0,hebrew
+Noto Serif Hebrew,"wdth,wght@62.5,900",/Expressive/Excited,0,hebrew
+Noto Serif Hebrew,"wdth,wght@100,900",/Expressive/Excited,0,hebrew
 Noto Serif Hebrew,"wdth,wght@62.5,100",/Expressive/Futuristic,0,hebrew
 Noto Serif Hebrew,"wdth,wght@100,100",/Expressive/Futuristic,0,hebrew
 Noto Serif Hebrew,"wdth,wght@62.5,900",/Expressive/Futuristic,0,hebrew
@@ -25724,6 +25765,10 @@ Open Sans,"wdth,wght@75,300",/Expressive/Cute,5,
 Open Sans,"wdth,wght@75,800",/Expressive/Cute,5,
 Open Sans,"wdth,wght@100,300",/Expressive/Cute,5,
 Open Sans,"wdth,wght@100,800",/Expressive/Cute,5,
+Open Sans,"wdth,wght@75,300",/Expressive/Excited,0,hebrew
+Open Sans,"wdth,wght@100,300",/Expressive/Excited,0,hebrew
+Open Sans,"wdth,wght@75,800",/Expressive/Excited,0,hebrew
+Open Sans,"wdth,wght@100,800",/Expressive/Excited,0,hebrew
 Open Sans,"wdth,wght@75,300",/Expressive/Futuristic,0,cyrillic
 Open Sans,"wdth,wght@100,300",/Expressive/Futuristic,0,cyrillic
 Open Sans,"wdth,wght@75,800",/Expressive/Futuristic,0,cyrillic
@@ -31378,6 +31423,7 @@ Rubik Doodle Triangles,,/Expressive/Awkward,84,
 Rubik Doodle Triangles,,/Expressive/Childlike,0,cyrillic
 Rubik Doodle Triangles,,/Expressive/Competent,0,hebrew
 Rubik Doodle Triangles,,/Expressive/Cute,0,cyrillic
+Rubik Doodle Triangles,,/Expressive/Excited,0,hebrew
 Rubik Doodle Triangles,,/Expressive/Futuristic,80,cyrillic
 Rubik Doodle Triangles,,/Expressive/Happy,0,cyrillic
 Rubik Doodle Triangles,,/Expressive/Innovative,40,
@@ -31420,6 +31466,7 @@ Rubik Glitch Pop,,/Expressive/Awkward,95,
 Rubik Glitch Pop,,/Expressive/Childlike,0,cyrillic
 Rubik Glitch Pop,,/Expressive/Competent,0,hebrew
 Rubik Glitch Pop,,/Expressive/Cute,0,cyrillic
+Rubik Glitch Pop,,/Expressive/Excited,0,hebrew
 Rubik Glitch Pop,,/Expressive/Futuristic,80,cyrillic
 Rubik Glitch Pop,,/Expressive/Happy,0,cyrillic
 Rubik Glitch Pop,,/Expressive/Innovative,35,
@@ -31440,6 +31487,7 @@ Rubik Glitch,,/Expressive/Childlike,0,cyrillic
 Rubik Glitch,,/Expressive/Competent,0,hebrew
 Rubik Glitch,,/Expressive/Cute,0,cyrillic
 Rubik Glitch,,/Expressive/Excited,56,
+Rubik Glitch,,/Expressive/Excited,85,hebrew
 Rubik Glitch,,/Expressive/Futuristic,10,
 Rubik Glitch,,/Expressive/Futuristic,80,cyrillic
 Rubik Glitch,,/Expressive/Happy,0,cyrillic
@@ -31509,6 +31557,7 @@ Rubik Maps,,/Expressive/Awkward,90,
 Rubik Maps,,/Expressive/Childlike,0,cyrillic
 Rubik Maps,,/Expressive/Competent,0,hebrew
 Rubik Maps,,/Expressive/Cute,0,cyrillic
+Rubik Maps,,/Expressive/Excited,0,hebrew
 Rubik Maps,,/Expressive/Futuristic,0,cyrillic
 Rubik Maps,,/Expressive/Happy,0,cyrillic
 Rubik Maps,,/Expressive/Innovative,50,
@@ -31529,6 +31578,7 @@ Rubik Marker Hatch,,/Expressive/Childlike,0,cyrillic
 Rubik Marker Hatch,,/Expressive/Competent,0,hebrew
 Rubik Marker Hatch,,/Expressive/Cute,0,cyrillic
 Rubik Marker Hatch,,/Expressive/Excited,56,
+Rubik Marker Hatch,,/Expressive/Excited,86,hebrew
 Rubik Marker Hatch,,/Expressive/Futuristic,0,cyrillic
 Rubik Marker Hatch,,/Expressive/Happy,0,cyrillic
 Rubik Marker Hatch,,/Expressive/Innovative,35,
@@ -31668,6 +31718,7 @@ Rubik Scribble,,/Expressive/Awkward,65,
 Rubik Scribble,,/Expressive/Childlike,0,cyrillic
 Rubik Scribble,,/Expressive/Competent,0,hebrew
 Rubik Scribble,,/Expressive/Cute,74,cyrillic
+Rubik Scribble,,/Expressive/Excited,0,hebrew
 Rubik Scribble,,/Expressive/Futuristic,0,cyrillic
 Rubik Scribble,,/Expressive/Happy,72,cyrillic
 Rubik Scribble,,/Expressive/Playful,40,
@@ -31687,6 +31738,7 @@ Rubik Spray Paint,,/Expressive/Childlike,0,cyrillic
 Rubik Spray Paint,,/Expressive/Competent,0,hebrew
 Rubik Spray Paint,,/Expressive/Cute,0,cyrillic
 Rubik Spray Paint,,/Expressive/Excited,10,
+Rubik Spray Paint,,/Expressive/Excited,70,hebrew
 Rubik Spray Paint,,/Expressive/Futuristic,0,cyrillic
 Rubik Spray Paint,,/Expressive/Happy,68,cyrillic
 Rubik Spray Paint,,/Expressive/Happy,40,hebrew
@@ -31783,6 +31835,8 @@ Rubik,wght@300,/Expressive/Competent,74,
 Rubik,wght@900,/Expressive/Competent,74,
 Rubik,wght@300,/Expressive/Cute,0,cyrillic
 Rubik,wght@900,/Expressive/Cute,0,cyrillic
+Rubik,wght@300,/Expressive/Excited,0,hebrew
+Rubik,wght@900,/Expressive/Excited,0,hebrew
 Rubik,wght@300,/Expressive/Futuristic,0,cyrillic
 Rubik,wght@900,/Expressive/Futuristic,0,cyrillic
 Rubik,,/Expressive/Happy,30,
@@ -32728,6 +32782,7 @@ Secular One,,/Expressive/Awkward,0,hebrew
 Secular One,,/Expressive/Calm,45,
 Secular One,,/Expressive/Childlike,0,hebrew
 Secular One,,/Expressive/Competent,75,hebrew
+Secular One,,/Expressive/Excited,0,hebrew
 Secular One,,/Expressive/Futuristic,0,hebrew
 Secular One,,/Expressive/Happy,0,hebrew
 Secular One,,/Expressive/Innovative,10,
@@ -33760,6 +33815,7 @@ Solitreo,,/Expressive/Childlike,50,hebrew
 Solitreo,,/Expressive/Competent,0,hebrew
 Solitreo,,/Expressive/Cute,25,
 Solitreo,,/Expressive/Excited,50,
+Solitreo,,/Expressive/Excited,10,hebrew
 Solitreo,,/Expressive/Futuristic,0,hebrew
 Solitreo,,/Expressive/Happy,12,
 Solitreo,,/Expressive/Loud,1,
@@ -34728,6 +34784,7 @@ Sue Ellen Francisco,,/Script/Handwritten,100,
 Suez One,,/Expressive/Awkward,0,hebrew
 Suez One,,/Expressive/Childlike,0,hebrew
 Suez One,,/Expressive/Competent,65,hebrew
+Suez One,,/Expressive/Excited,0,hebrew
 Suez One,,/Expressive/Futuristic,0,hebrew
 Suez One,,/Expressive/Happy,0,hebrew
 Suez One,,/Expressive/Loud,41,
@@ -35474,6 +35531,7 @@ Tinos,,/Expressive/Childlike,0,cyrillic
 Tinos,,/Expressive/Competent,70,
 Tinos,,/Expressive/Competent,40,hebrew
 Tinos,,/Expressive/Cute,0,cyrillic
+Tinos,,/Expressive/Excited,0,hebrew
 Tinos,,/Expressive/Futuristic,0,cyrillic
 Tinos,,/Expressive/Happy,0,cyrillic
 Tinos,,/Expressive/Loud,1,
@@ -36523,6 +36581,7 @@ Varela Round,,/Expressive/Calm,85,
 Varela Round,,/Expressive/Childlike,0,hebrew
 Varela Round,,/Expressive/Competent,35,
 Varela Round,,/Expressive/Cute,10,
+Varela Round,,/Expressive/Excited,0,hebrew
 Varela Round,,/Expressive/Futuristic,0,hebrew
 Varela Round,,/Expressive/Happy,75,hebrew
 Varela Round,,/Expressive/Loud,1,
